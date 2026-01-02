@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KuroVerse ID - Enter the Dark Otaku World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="effect.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-text">KURO</span><span class="logo-accent">VERSE</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#community" class="nav-link">Community</a></li>
+            </ul>
+            <button class="btn-join" onclick="scrollToSection('community')">Join Now</button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h1 class="hero-title">KUROVERSE <span class="title-accent">ID</span></h1>
+                <p class="hero-subtitle">Enter the Dark Otaku World</p>
+                <p class="hero-description">
+                    Komunitas anime, manga, dan gaming terbesar di Indonesia. 
+                    Bergabunglah dengan ribuan otaku lainnya dan temukan dunia yang gelap namun penuh warna.
+                </p>
+                <button class="btn-primary" onclick="scrollToSection('community')">
+                    <span>Join Community</span>
+                    <div class="btn-glow"></div>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Active Members</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon">📺</div>
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Anime Discussed</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon">🎉</div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Monthly Events</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About <span class="text-accent">KuroVerse ID</span></h2>
+            <div class="about-content">
+                <div class="about-card reveal">
+                    <div class="card-icon">🌑</div>
+                    <h3>Komunitas Otaku Terbesar</h3>
+                    <p>
+                        KuroVerse ID adalah rumah bagi para pecinta anime, manga, manhwa, dan gaming. 
+                        Kami menyediakan ruang untuk berbagi, berdiskusi, dan menemukan teman dengan passion yang sama.
+                    </p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">⚡</div>
+                    <h3>Konten & Update Terbaru</h3>
+                    <p>
+                        Dapatkan informasi terbaru tentang anime season ini, rekomendasi manga hidden gem, 
+                        tips gaming, dan event menarik yang kami selenggarakan secara rutin.
+                    </p>
+                </div>
+                <div class="about-card reveal">
+                    <div class="card-icon">🎮</div>
+                    <h3>Lebih dari Sekedar Chat</h3>
+                    <p>
+                        Dari diskusi teori anime hingga gaming session bersama, dari sharing fanart hingga 
+                        cosplay showcase. Semua ada di KuroVerse ID!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title reveal">Why <span class="text-accent">Join Us?</span></h2>
+            <div class="features-grid">
+                <div class="feature-item reveal">
+                    <div class="feature-icon">💬</div>
+                    <h3>Active Community</h3>
+                    <p>Chat 24/7 dengan ribuan otaku lainnya</p>
+                </div>
+                <div class="feature-item reveal">
+                    <div class="feature-icon">🎁</div>
+                    <h3>Exclusive Rewards</h3>
+                    <p>Giveaway rutin dan hadiah menarik</p>
+                </div>
+                <div class="feature-item reveal">
+                    <div class="feature-icon">📚</div>
+                    <h3>Daily Updates</h3>
+                    <p>Info anime, manga, dan game terbaru</p>
+                </div>
+                <div class="feature-item reveal">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Creative Space</h3>
+                    <p>Showcase fanart, cosplay, dan karya</p>
+                </div>
+                <div class="feature-item reveal">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Fun Events</h3>
+                    <p>Gaming night, watch party, dan kontes</p>
+                </div>
+                <div class="feature-item reveal">
+                    <div class="feature-icon">🤝</div>
+                    <h3>Friendly Vibes</h3>
+                    <p>Toxic-free zone, semua welcome!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title reveal">What <span class="text-accent">Members Say</span></h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Komunitas paling asik! Gak ada toxic, semua supportif. Nemu banyak temen baru yang suka anime sama kayak gue."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <div class="author-name">Akira</div>
+                                <div class="author-role">Member since 2024</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Update anime dan manga selalu cepet! Giveaway nya juga sering banget. Recommended buat kalian pecinta anime!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">S</div>
+                            <div class="author-info">
+                                <div class="author-name">Sakura</div>
+                                <div class="author-role">Active Member</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Gaming session bareng seru banget! Watch party nya juga keren. Best otaku community in Indonesia!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <div class="author-name">Ryu</div>
+                                <div class="author-role">Gaming Squad</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title reveal">Frequently Asked <span class="text-accent">Questions</span></h2>
+            <div class="faq-container">
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Apa itu KuroVerse ID?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>KuroVerse ID adalah komunitas anime, manga, dan gaming terbesar di Indonesia. Kami menyediakan platform untuk para otaku berkumpul, berbagi, dan menikmati passion mereka bersama.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Apakah gratis untuk bergabung?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya! Bergabung dengan KuroVerse ID 100% GRATIS. Tidak ada biaya langganan atau hidden fees.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Apa bedanya Saluran dan Group Chat?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Saluran adalah untuk update dan informasi satu arah dari admin (broadcast only). Group Chat adalah untuk diskusi interaktif antar member.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Apakah ada rules yang harus diikuti?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, kami punya rules dasar: No toxic, respect all members, no spam, dan no NSFW content. Rules lengkap akan diberikan saat join.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>Bagaimana cara ikut event komunitas?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Event akan diumumkan di Saluran WhatsApp dan Group Chat. Biasanya ada pendaftaran atau persyaratan khusus yang akan dijelaskan di announcement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="community" id="community">
+        <div class="container">
+            <h2 class="section-title reveal">Join Our <span class="text-accent">Community</span></h2>
+            <p class="section-subtitle reveal">Pilih cara terbaik untuk bergabung dengan kami</p>
+            
+            <div class="community-cards">
+                <!-- Saluran WhatsApp Card -->
+                <div class="community-card reveal">
+                    <div class="card-header">
+                        <div class="wa-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </div>
+                        <h3>Saluran WhatsApp</h3>
+                    </div>
+                    <p class="card-description">
+                        Dapatkan update terbaru, rekomendasi anime, manga release, dan konten eksklusif 
+                        langsung di WhatsApp kamu. Satu arah, tanpa spam!
+                    </p>
+                    <ul class="card-features">
+                        <li>✓ Update anime & manga terbaru</li>
+                        <li>✓ Rekomendasi eksklusif</li>
+                        <li>✓ Event & giveaway info</li>
+                        <li>✓ Konten tanpa spam</li>
+                    </ul>
+                    <a href="https://whatsapp.com/channel/0029VbBYQeKIN9is5fd8xs1Z" target="_blank" rel="noopener noreferrer" class="btn-community">
+                        <span>Join Saluran</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Group Chat WhatsApp Card -->
+                <div class="community-card reveal">
+                    <div class="card-header">
+                        <div class="wa-icon group">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                        </div>
+                        <h3>Group Chat WhatsApp</h3>
+                    </div>
+                    <p class="card-description">
+                        Ngobrol langsung dengan sesama otaku, sharing meme, diskusi teori anime, 
+                        request rekomendasi, dan jadilah bagian dari keluarga KuroVerse!
+                    </p>
+                    <ul class="card-features">
+                        <li>✓ Diskusi anime & manga</li>
+                        <li>✓ Gaming session bareng</li>
+                        <li>✓ Sharing fanart & meme</li>
+                        <li>✓ Bertemu teman baru</li>
+                    </ul>
+                    <a href="https://chat.whatsapp.com/BpWOUzk8v1R2OtGxLqy5mP" target="_blank" rel="noopener noreferrer" class="btn-community">
+                        <span>Join Group Chat</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <span class="logo-text">KURO</span><span class="logo-accent">VERSE</span>
+            </div>
+            <p class="footer-slogan">"One Verse. One Kuro."</p>
+        
+            
+            <p class="footer-copyright">© 2026 KuroVerse ID. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="logic.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
